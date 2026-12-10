@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Julya Gonçalves — Where communication meets data">
+  <rect width="1200" height="300" rx="22" fill="#f7f5f0"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="22" fill="none" stroke="#c9d5d0"/>
+  <g fill="none" stroke-width="2">
+    <circle cx="1010" cy="150" r="112" stroke="#1f5b58"/>
+    <circle cx="1010" cy="150" r="70" stroke="#b33670"/>
+    <circle cx="935" cy="190" r="48" stroke="#1f5b58"/>
+  </g>
+  <circle cx="1010" cy="150" r="30" fill="#123b3b"/>
+  <text x="1010" y="160" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700">JG.</text>
+  <text x="60" y="78" fill="#b33670" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="4">COMMUNICATION · BUSINESS · DATA</text>
+  <text x="58" y="150" fill="#102725" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="-2">Julya Gonçalves</text>
+  <text x="60" y="198" fill="#b33670" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic">Where communication meets data.</text>
+  <text x="60" y="244" fill="#566966" font-family="Segoe UI, Arial, sans-serif" font-size="19">Commercial strategy · Data analytics · Automation · Continuous improvement</text>
+</svg>
