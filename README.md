@@ -55,16 +55,9 @@ Public repositories contain conceptual, sanitized demonstrations only — no emp
 | Project coordination | Excel | Process automation | Process standardization |
 | Process mapping | KPI & indicator management | VBA | Documentation & handover |
 
-<p>
-  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-123b3b?style=flat-square&logo=powerbi&logoColor=white">
-  <img alt="DAX" src="https://img.shields.io/badge/DAX-123b3b?style=flat-square">
-  <img alt="Power Query" src="https://img.shields.io/badge/Power_Query-123b3b?style=flat-square">
-  <img alt="Python" src="https://img.shields.io/badge/Python-1f5b58?style=flat-square&logo=python&logoColor=white">
-  <img alt="Power Apps" src="https://img.shields.io/badge/Power_Apps-1f5b58?style=flat-square&logo=powerapps&logoColor=white">
-  <img alt="Power Automate" src="https://img.shields.io/badge/Power_Automate-1f5b58?style=flat-square&logo=powerautomate&logoColor=white">
-  <img alt="Excel" src="https://img.shields.io/badge/Excel-1f5b58?style=flat-square">
-  <img alt="Lean · Kaizen · PDCA" src="https://img.shields.io/badge/Lean_%C2%B7_Kaizen_%C2%B7_PDCA-b33670?style=flat-square">
-</p>
+🟢 **Power BI** · **DAX** · **Power Query**  
+🟩 **Python** · **Power Apps** · **Power Automate** · **Excel**  
+🟣 **Lean · Kaizen · PDCA**
 
 ## 💼 Experience
 
