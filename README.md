@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://julyagoncalves21.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-julyagoncalves21.github.io-123b3b?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/julya-gon%C3%A7alves/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Julya_Gon%C3%A7alves-b33670?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <img alt="Languages" src="https://img.shields.io/badge/PT_%C2%B7_EN_%C2%B7_ES-portfolio-1f5b58?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -14,10 +13,10 @@
   <a href="#-skills--tools">Skills & tools</a> ·
   <a href="#-experience">Experience</a> ·
   <a href="#-recognition">Recognition</a> ·
-  <a href="#-connect">Connect</a> ·
-  <a href="#-em-português">Português</a> ·
-  <a href="#-en-español">Español</a>
+  <a href="#-connect">Connect</a>
 </p>
+
+<p align="center"><a href="#-em-português">PT</a> · <a href="#-about">EN</a> · <a href="#-en-español">ES</a></p>
 
 ---
 
